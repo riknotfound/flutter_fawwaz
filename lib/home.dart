@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_application_1/profil.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
@@ -20,9 +21,7 @@ class _HomePageState extends State<HomePage> {
     Center(
       child: Text('Halaman Cart'),
     ),
-    Center(
-      child: Text('Halaman Profile'),
-    ),
+    ProfilePage(),
   ];
 
   @override
